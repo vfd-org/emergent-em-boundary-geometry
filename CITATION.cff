@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Electromagnetism as an Emergent Boundary Phenomenon: Torsional Phase Non-Closure on Dual φ-Scaled Hyperspherical Polytope Surfaces"
+authors:
+  - family-names: Smart
+    given-names: Lee
+affiliation: "Vibrational Field Dynamics Institute"
+date-released: 2025-12-04
+version: "1.0"
+license: MIT
+keywords:
+  - electromagnetism
+  - fine-structure constant
+  - hyperspherical geometry
+  - 120-cell
+  - 600-cell
+  - golden ratio
+  - geometric foundations
+abstract: >
+  A geometric framework in which the electromagnetic interaction arises as a
+  necessary consequence of torsional phase non-closure on a closed
+  hyperspherical surface tessellated by dual regular 4-polytopes.
+repository-code: "https://github.com/vfd-org/emergent-em-boundary-geometry"
+contact:
+  - name: Lee Smart
+    email: contact@vibrationalfielddynamics.org

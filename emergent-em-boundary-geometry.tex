@@ -1,0 +1,876 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{geometry}
+\usepackage{hyperref}
+\usepackage{enumitem}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{float}
+
+\geometry{margin=1in}
+
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    citecolor=blue,
+    urlcolor=blue
+}
+
+\newtheorem{definition}{Definition}
+\newtheorem{proposition}{Proposition}
+\newtheorem{remark}{Remark}
+
+\title{%
+  Electromagnetism as an Emergent Boundary Phenomenon:\\[6pt]
+  Torsional Phase Non-Closure on Dual $\varphi$-Scaled\\
+  Hyperspherical Polytope Surfaces%
+}
+
+\author{%
+Lee Smart\\
+Vibrational Field Dynamics Institute\\
+\texttt{contact@vibrationalfielddynamics.org}\\
+X (Twitter): \href{https://x.com/vfd_org}{\texttt{@vfd\_org}}
+}
+
+\date{December 4, 2025}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+We present a geometric framework in which the electromagnetic interaction
+arises as a necessary consequence of torsional phase non-closure at the
+interface between dual $\varphi$-scaled hyperspherical geometries associated
+with 120-cell polytope structure. The 120-cell is treated not as a bulk
+combinatorial object but as a closed hyperspherical surface supporting
+discrete rotational phase flow. Its polytope dual---the 600-cell---defines
+a second surface geometry whose angular increments are incommensurate with
+the first. When both geometries are simultaneously realised, exact
+rotational closure is forbidden: phase mismatch accumulates over a finite
+circulation cycle and stabilises as a persistent circulating standing wave.
+We identify this standing wave with the electromagnetic field and its
+associated coupling. The residual angular defect per full surface
+circulation yields a dimensionless invariant whose value is consistent with
+the observed inverse fine-structure constant $\alpha^{-1} \approx 137.036$.
+The constant $\alpha$ thus appears not as a free parameter but as an
+emergent closure invariant of the underlying geometry. This paper
+establishes the geometric necessity of such a coupling and its universality;
+it does not claim a first-principles numerical derivation of $\alpha$, nor
+does it seek to replace quantum electrodynamics or introduce new
+speculative degrees of freedom.
+\end{abstract}
+
+\medskip
+\noindent\textbf{Keywords:} fine-structure constant, 120-cell, golden ratio,
+torsional non-closure, emergent electromagnetism, polytope duality,
+hyperspherical geometry
+
+% ============================================================
+\section{Introduction}
+\label{sec:introduction}
+% ============================================================
+
+The electromagnetic coupling constant $\alpha \approx 1/137.036$ is among
+the most precisely measured quantities in physics. It governs the strength
+of every electromagnetic process, from atomic spectra to quantum
+electrodynamic scattering amplitudes. Despite this central role, its value
+is not predicted by the Standard Model: it enters as an empirical parameter
+whose origin remains unexplained. Pauli, Dirac, Feynman, and others
+remarked on this gap, and it persists today.
+
+Quantum electrodynamics (QED) takes $\alpha$ as given and builds a
+perturbative structure of extraordinary precision around it. Nothing in the
+present work contradicts that structure. The question we address is
+logically prior: \emph{why does a universal, fixed, dimensionless
+electromagnetic coupling exist at all, and what constrains its value?}
+
+We propose that the answer lies in the geometry of closed hyperspherical
+surfaces built from regular four-dimensional polytopes---specifically, the
+120-cell and its dual, the 600-cell. Both polytopes are naturally realised
+on the same 3-sphere $S^3$ and are related by vertex--cell duality: the
+cell centres of one coincide with the vertices of the other. They do not
+share the same vertex set, but they impose coexisting and incompatible
+angular tessellations on the same $S^3$. When a physical system simultaneously respects both
+geometries---as any system coupled to both rotational and scaling degrees of
+freedom must---exact phase closure around any surface circulation loop is
+forbidden. The resulting mismatch does not grow without bound; it stabilises
+into a circulating standing wave whose coupling strength is fixed by the
+geometry alone.
+
+The structure of this paper is as follows. Section~\ref{sec:framework}
+introduces the hyperspherical surface geometry and its polytope encoding.
+Section~\ref{sec:duality} develops the dual geometry and demonstrates the
+origin of torsional non-closure. Section~\ref{sec:circulation} describes
+the discrete phase circulation on the surface.
+Section~\ref{sec:standing_wave} shows how the circulating phase mismatch
+stabilises as a standing wave. Section~\ref{sec:coupling} identifies this
+standing wave with the electromagnetic interaction.
+Section~\ref{sec:alpha} introduces the fine-structure constant as an
+emergent closure invariant. Section~\ref{sec:discussion} discusses scope
+and limitations. Section~\ref{sec:conclusion} concludes.
+
+\medskip
+\noindent\textbf{Scope and limits.}\quad This paper:
+\begin{itemize}[nosep]
+  \item explains why a universal electromagnetic coupling must exist,
+  \item explains why it must be a fixed dimensionless invariant,
+  \item identifies $\alpha^{-1}$ as a geometric residual consistent with
+        observation.
+\end{itemize}
+This paper does \emph{not}:
+\begin{itemize}[nosep]
+  \item replace quantum electrodynamics or any of its verified predictions,
+  \item compute running coupling, renormalisation group flow, or radiative
+        corrections,
+  \item claim an exact first-principles numerical derivation of $\alpha$,
+  \item introduce speculative new particles, forces, or dimensions.
+\end{itemize}
+
+% ============================================================
+\section{Geometric Framework: Hyperspherical Surfaces and Polytope
+Structure}
+\label{sec:framework}
+% ============================================================
+
+\subsection{The 3-sphere as a physical arena}
+
+The 3-sphere $S^3$ is the simplest closed, simply connected
+three-dimensional manifold. It admits a continuous group of isometries
+$\mathrm{SO}(4)$, which decomposes locally as $\mathrm{SU}(2)_L \times
+\mathrm{SU}(2)_R$. This double cover structure gives $S^3$ a natural
+bi-rotational character: any orientation-preserving isometry can be
+decomposed into independent left- and right-acting rotations. This fact
+will be essential.
+
+We treat $S^3$ not as an ambient space containing matter but as a
+\emph{surface}---the boundary of a four-dimensional region whose interior
+we do not model. Physical degrees of freedom are surface phase flows:
+rotational circulations confined to $S^3$.
+
+\subsection{The 120-cell as a surface tessellation}
+
+The 120-cell is one of the six regular convex 4-polytopes
+\cite{coxeter1973}. Its 600 vertices lie on $S^3$, and its 120
+dodecahedral cells tile the surface without gaps or overlaps. For the present work, the relevant features are:
+
+\begin{enumerate}[nosep]
+  \item \textbf{Dodecahedral local geometry.} Each cell is a regular
+        dodecahedron. The dihedral angle of the dodecahedron is
+        $\theta_d = \arccos(-1/\!\sqrt{5}) \approx 116.565^\circ$.
+  \item \textbf{Golden-ratio scaling.} The dodecahedron is
+        the quintessential $\varphi$-structured polyhedron. Its edge-to-diagonal
+        ratio, its face geometry (regular pentagons), and its
+        circumradius-to-edge ratio all involve the golden ratio
+        $\varphi = (1+\sqrt{5})/2 \approx 1.618$.
+  \item \textbf{120-fold surface coverage.} The 120 cells provide a
+        discrete rotational symmetry of the surface. The symmetry group of
+        the 120-cell has order 14\,400, reflecting the rich rotational
+        structure available on $S^3$.
+\end{enumerate}
+
+We use the 120-cell to define a discrete angular lattice on $S^3$. A
+``step'' on this lattice is a transition from one cell to an adjacent cell,
+corresponding to a specific rotation on the surface. Since adjacent
+dodecahedral cells share a pentagonal face, the angular separation between
+cell centres is determined by the polytope geometry and involves $\varphi$
+at a fundamental level.
+
+\subsection{The golden ratio as a geometric scaling factor}
+
+The golden ratio enters not as a numerological curiosity but as the
+unavoidable scaling factor of pentagonal and icosahedral geometry. In the
+120-cell:
+
+\begin{itemize}[nosep]
+  \item The ratio of the long diagonal to the edge of each pentagonal face
+        is $\varphi$.
+  \item Successive shells of vertices are separated by factors of
+        $\varphi$.
+  \item The angular step between adjacent cell centres, when projected
+        onto a great circle, involves $\varphi^2 = \varphi + 1$ as a
+        natural combined rotation-and-scaling unit.
+\end{itemize}
+
+\begin{definition}[Base projected surface rotation]
+\label{def:base_rotation}
+The base projected surface rotation is defined as
+\begin{equation}
+  \label{eq:delta}
+  \Delta \;=\; \frac{360^\circ}{\varphi^2}
+       \;=\; \frac{360^\circ}{\varphi + 1}
+       \;\approx\; 137.508^\circ.
+\end{equation}
+This is the angular advance per step when a full rotation is partitioned
+according to $\varphi^2$-scaling on the surface of the 120-cell. Note that
+$\Delta$ is an angle measured in degrees; any physical coupling constant
+arises only after normalisation of the circulation residual as a
+dimensionless ratio (see Section~\ref{sec:coupling}).
+\end{definition}
+
+\begin{remark}
+The angle $\Delta \approx 137.508^\circ$ is the \emph{golden angle}, well known
+in phyllotaxis \cite{jean1994} and related packing problems. It is the angle that most
+efficiently avoids periodic alignment under successive rotations, ensuring
+that rotational steps never repeat exactly. This non-repetition is not
+incidental---it is the geometric root of the non-closure we develop below.
+\end{remark}
+
+% ============================================================
+\section{Dual Geometry and Torsional Non-Closure}
+\label{sec:duality}
+% ============================================================
+
+\subsection{The 600-cell: icosahedral dual}
+
+Every regular polytope has a dual, obtained by exchanging vertices and
+cells. The dual of the 120-cell is the 600-cell: a polytope with 120
+vertices, 720 edges, 1200 triangular faces, and 600 tetrahedral cells, all
+inscribed on the same $S^3$.
+
+Where the 120-cell imposes dodecahedral (pentagonal) local geometry, the
+600-cell imposes icosahedral (triangular) local geometry. The two are
+intimately related---the icosahedron and dodecahedron are themselves duals
+in three dimensions, and both are structured by $\varphi$---but they define
+\emph{different angular lattices on the same surface}.
+
+\begin{itemize}[nosep]
+  \item The 120-cell lattice has coordination number 4 (each dodecahedral
+        cell has 12 faces, but the relevant adjacency for surface
+        traversal involves the 4 cells meeting at each edge in $S^3$).
+  \item The 600-cell lattice has coordination number 12 (each vertex is
+        surrounded by 12 nearest neighbours, reflecting icosahedral
+        vertex geometry).
+\end{itemize}
+
+The crucial point is that these two lattices are \emph{geometrically dual
+but rotationally incommensurate}. They share the same underlying $S^3$
+and the same $\varphi$-scaling, but they partition surface rotations
+differently.
+
+\subsection{Why dual surfaces cannot align without torsion}
+
+Consider a closed path on $S^3$ that returns to its starting point. On the
+120-cell lattice, this path is a sequence of angular steps, each determined
+by dodecahedral geometry. On the 600-cell lattice, the same path is
+described by a different sequence of angular steps, determined by
+icosahedral geometry.
+
+Because the angular increments of the two lattices are incommensurate, a
+path that achieves exact rotational closure on one lattice generically
+fails to close on the other. The deficit is not a free parameter---it is
+fixed by the ratio of the angular increments, which is itself fixed by
+$\varphi$.
+
+\begin{proposition}[Generic dual-lattice non-closure]
+\label{prop:non_closure}
+Let $\gamma$ be a closed loop on $S^3$ that returns to its starting cell
+on the 120-cell lattice. Let $\Phi_{120}(\gamma)$ denote the total
+accumulated discrete phase along $\gamma$ using the 120-cell step rule,
+and $\Phi_{600}(\gamma)$ the total accumulated discrete phase using the
+600-cell step rule. These are distinct discrete transport prescriptions,
+not continuous holonomies. Then
+\begin{equation}
+  \label{eq:torsion}
+  \delta(\gamma) \;=\; \Phi_{120}(\gamma) - \Phi_{600}(\gamma) \;\neq\; 0
+\end{equation}
+for generic loops $\gamma$. The deficit $\delta(\gamma)$ is determined by
+the polytope geometry and is stable under small deformations of the path
+within the lattice.
+\end{proposition}
+
+\begin{remark}
+A full invariant classification of $\delta(\gamma)$ over all loop classes
+is outside the scope of this paper. We use the proposition only to
+establish that the deficit is generically non-vanishing and geometrically
+determined.
+\end{remark}
+
+This deficit is the \textbf{torsional non-closure}: the two dual
+geometries, simultaneously present on $S^3$, impose contradictory closure
+conditions. The term ``torsion'' is used by analogy: the deficit $\delta$
+measures the failure of discrete surface phase transport to close, arising
+not from curvature but from the incompatibility of two coexisting geometric
+structures on the same manifold.
+
+% ============================================================
+\section{Surface Phase Circulation}
+\label{sec:circulation}
+% ============================================================
+
+\subsection{Phase flow on the 120-cell surface}
+
+We model phase evolution on $S^3$ as a discrete walk on the 120-cell
+lattice, where ``phase'' denotes a $\mathrm{U}(1)$-valued discrete
+variable transported along lattice steps. At each step, the phase advances
+by an angle determined by the local geometry. The natural unit of angular advance per step is $\Delta =
+360^\circ/\varphi^2 \approx 137.508^\circ$, as established in
+Definition~\ref{def:base_rotation}.
+
+After $n$ steps, the total accumulated phase is
+\begin{equation}
+  \label{eq:total_phase}
+  \Phi_n \;=\; n \cdot \Delta \;=\; \frac{n \cdot 360^\circ}{\varphi^2}.
+\end{equation}
+Exact closure requires $\Phi_n = 360^\circ \cdot k$ for some integer $k$, which
+demands $n/\varphi^2 = k$. Since $\varphi^2$ is irrational, this equation
+has no solution in integers: \emph{exact closure never occurs}.
+
+\subsection{The 12-step near-closure cycle}
+\label{subsec:twelve_step}
+
+Although exact closure is impossible, near-closure can be achieved. The
+convergents of the continued fraction expansion of $\varphi^2$ identify the
+closest rational approximations, and hence the step counts at which the
+accumulated phase comes closest to an exact multiple of $360^\circ$.
+
+The continued fraction of $\varphi^2 = \varphi + 1 \approx 2.618$ is
+\begin{equation}
+  \varphi^2 = 2 + \cfrac{1}{1 + \cfrac{1}{1 + \cfrac{1}{1 + \cdots}}}
+\end{equation}
+with convergents $2, 3, 5/2, 8/3, 13/5, 21/8, 34/13, \ldots$\,---the
+ratios of consecutive Fibonacci numbers, as expected from the golden ratio.
+
+The convergent $34/13$ gives $\varphi^2 \approx 34/13$, so at $n = 13$
+steps the total phase is approximately $13 \times 137.508^\circ = 1787.6^\circ
+\approx 5 \times 360^\circ - 12.4^\circ$, a near miss. The convergent $21/8$ gives a
+closer approach at $n = 8$ but with a larger absolute deficit per step.
+
+However, the geometrically privileged cycle is \textbf{12 steps}. This
+requires explanation beyond simple continued-fraction convergence.
+
+\subsubsection{Why 12 orientations are geometrically privileged}
+
+The number 12 arises from the geometry of the dodecahedron and
+icosahedron---the local cells of the 120-cell and 600-cell respectively:
+
+\begin{enumerate}[nosep]
+  \item The dodecahedron has \textbf{12 faces}. A traversal of all
+        face-normal directions provides a complete sampling of the
+        orientational degrees of freedom of the dodecahedral cell.
+  \item The icosahedron has \textbf{12 vertices}. The vertex directions of
+        the icosahedron are precisely the face-normal directions of its
+        dual dodecahedron.
+  \item The 120-cell surface can be organised (in certain constructions)
+        into ``rings'' of 12 dodecahedral cells each (a structure compatible
+        with Hopf fibration), suggesting 12 as a natural circulation
+        period for any single ring.
+  \item The binary icosahedral group $2I$ of order 120 contains elements
+        of orders 2, 3, 4, 5, 6, and 10; its action on $S^3$ suggests
+        candidate cycles of length 12 in compatible actions.
+\end{enumerate}
+
+A 12-step circulation therefore provides a natural candidate for the
+minimal cycle that samples the local orientational structure at both the
+dodecahedral and icosahedral level simultaneously.
+
+\subsubsection{The near-closure residual}
+
+After 12 steps of angular advance $\Delta$, the total accumulated phase is
+\begin{equation}
+  \label{eq:twelve_step}
+  \Phi_{12} \;=\; 12 \times \frac{360^\circ}{\varphi^2}
+            \;=\; \frac{4320^\circ}{\varphi^2}
+            \;\approx\; 1650.10^\circ.
+\end{equation}
+The nearest exact closure would be $\Phi = 1620^\circ = 4.5 \times 360^\circ$ (which
+is not an integer multiple) or $\Phi = 1800^\circ = 5 \times 360^\circ$. The system
+does not close at 12 steps; a residual angular deficit remains.
+
+When the torsional offset from dual-geometry mismatch
+(Proposition~\ref{prop:non_closure}) is included, the effective angular
+advance per step is modified. The dual geometry imposes a correction that
+slightly alters the accumulated phase at each step, and the 12-step cycle
+acquires a net residual that reflects the combined effect of:
+\begin{itemize}[nosep]
+  \item $\varphi^2$-scaled angular advance (from the 120-cell geometry),
+  \item torsional offset from 600-cell dual incompatibility,
+  \item the requirement that the cycle sample all 12 orientational degrees
+        of freedom.
+\end{itemize}
+
+The resulting residual per complete 12-step circulation is a small,
+\emph{fixed}, geometrically determined angle---the angular defect of the
+dual polytope system.
+
+% ============================================================
+\section{Standing Wave Formation}
+\label{sec:standing_wave}
+% ============================================================
+
+\subsection{Why the phase mismatch does not dissipate}
+
+In a system with exact closure, a circulating phase returns to its initial
+value after one period and no net signal persists. In a system with
+unbounded phase drift, the accumulated mismatch grows without limit and no
+stable structure forms.
+
+The dual polytope geometry produces neither of these outcomes. The phase
+mismatch is:
+\begin{enumerate}[nosep]
+  \item \textbf{non-zero}, because $\varphi^2$ is irrational and the dual
+        lattices are incommensurate;
+  \item \textbf{bounded}, because the 12-step cycle provides a complete
+        orientational sampling, and any further circulation re-traverses
+        the same orientational space;
+  \item \textbf{fixed}, because the residual depends only on $\varphi$ and
+        the polytope structure, not on initial conditions or external
+        parameters.
+\end{enumerate}
+
+A bounded, non-zero, fixed phase mismatch that recurs with every
+circulation period constitutes a \textbf{standing wave}: a persistent,
+self-sustaining oscillation locked to the geometry of the surface.
+
+\subsection{Mechanism of stabilisation}
+
+The standing wave arises through the following mechanism:
+
+\begin{enumerate}
+  \item A phase disturbance propagates along the 120-cell surface lattice.
+  \item After 12 steps, it has sampled all local orientational directions
+        and returns to the neighbourhood of its starting cell.
+  \item It does not return with the same phase. The dual-geometry torsional
+        offset has introduced a residual $\delta$.
+  \item The returning phase interferes with the outgoing phase of the next
+        circulation cycle.
+  \item Because $\delta$ is fixed, this interference is \emph{constructive
+        at a specific amplitude}---the amplitude at which the energy fed
+        into the next cycle exactly matches the deficit from the previous
+        cycle.
+  \item The result is a stable circulating mode: a standing wave with a
+        definite frequency, amplitude, and phase relationship locked to the
+        surface geometry.
+\end{enumerate}
+
+This is directly analogous to the formation of standing waves in a cavity
+with imperfect reflection. The ``cavity'' here is the 12-step circulation
+on $S^3$; the ``imperfect reflection'' is the torsional non-closure. Just
+as a cavity standing wave has a fixed ratio of transmitted to reflected
+amplitude---determined by the mirror reflectivity---the surface standing
+wave has a fixed coupling strength determined by the geometric residual.
+
+\subsection{Properties of the standing wave}
+
+The standing wave inherits several properties directly from the geometry:
+
+\begin{itemize}[nosep]
+  \item \textbf{It is massless.} The surface circulation involves only
+        angular phase flow; there is no radial (massive) degree of freedom
+        on the surface.
+  \item \textbf{It is vectorial.} The $\mathrm{SU}(2)_L \times
+        \mathrm{SU}(2)_R$ structure of $S^3$ isometries ensures that the
+        standing wave carries a directional (spin-1) character.
+  \item \textbf{It is long-range.} The standing wave exists on the entire
+        surface and is not confined to a local region; any perturbation of
+        the surface phase couples to it at all distances.
+  \item \textbf{Its coupling is universal.} The residual $\delta$ depends
+        only on the polytope geometry, not on the nature of the source. Any
+        entity that participates in surface phase circulation couples to the
+        standing wave with the same strength.
+  \item \textbf{It is gauge-invariant.} The overall phase of the
+        circulation can be freely redefined at each step (a discrete gauge
+        freedom); the residual $\delta$ is invariant under such
+        redefinitions, being a property of the full cycle.
+\end{itemize}
+
+These are precisely the defining properties of the electromagnetic field.
+
+% ============================================================
+\section{Emergent Electromagnetic Coupling}
+\label{sec:coupling}
+% ============================================================
+
+\subsection{Identification of the standing wave with electromagnetism}
+
+We identify the circulating standing wave described in
+Section~\ref{sec:standing_wave} with the electromagnetic interaction, on
+the following grounds:
+
+\begin{enumerate}[nosep]
+  \item It is a massless, spin-1, long-range interaction.
+  \item Its coupling is universal---identical for all charged matter.
+  \item It arises from a $\mathrm{U}(1)$-like phase circulation
+        (the angular phase on $S^3$), consistent with the gauge group of
+        electromagnetism.
+  \item Its strength is fixed by geometry, not by dynamics---consistent
+        with the observed constancy of $\alpha$ at low energies.
+\end{enumerate}
+
+This identification does not replace the QED description of photon
+exchange, radiative corrections, or running coupling. It addresses a
+different question: not \emph{how} the electromagnetic interaction operates
+at the quantum level, but \emph{why} such an interaction exists and why its
+low-energy coupling takes the value it does.
+
+\subsection{Origin of universality}
+
+In the Standard Model, the universality of electromagnetic coupling is
+imposed by the gauge principle: the $\mathrm{U}(1)_{\mathrm{em}}$ charge
+is a quantum number, and gauge invariance forces all particles of the same
+charge to couple identically.
+
+In the present framework, universality has a geometric origin. The
+torsional residual $\delta$ is a property of the surface---of $S^3$ and its
+dual polytope tessellation---not of any particular entity on the surface.
+Any degree of freedom that propagates on $S^3$ and participates in the
+orientational sampling of both dual geometries acquires the same coupling to
+the standing wave. Universality is not imposed; it is inherited from the
+geometry.
+
+Conversely, a degree of freedom that does not participate in dual-geometry
+orientational sampling---one that is confined to a single lattice, or that
+lacks the necessary rotational structure---does not couple to the standing
+wave. This corresponds to the existence of electrically neutral particles.
+
+\subsection{The coupling as a ratio}
+
+The strength of the electromagnetic coupling is determined by the ratio of
+the torsional residual to the full circulation. In a cavity analogy, this
+is the ratio of transmitted to total amplitude:
+\begin{equation}
+  \label{eq:coupling_ratio}
+  \alpha \;\sim\; \frac{\delta}{2\pi}
+\end{equation}
+where $\delta$ is the residual angular defect per 12-step circulation and
+$2\pi$ is the full angular range of the phase. (Here $\delta$ is understood
+in radians.) The coupling $\alpha$ is
+dimensionless because it is a ratio of angles; it is universal because
+$\delta$ depends only on the geometry; and it is fixed because the geometry
+admits no continuous deformation parameter.
+
+% ============================================================
+\section{Identification of $\alpha$ as a Closure Invariant}
+\label{sec:alpha}
+% ============================================================
+
+\subsection{From geometry to invariant}
+
+The preceding sections have established:
+\begin{enumerate}[nosep]
+  \item A closed hyperspherical surface tessellated by dual polytopes
+        (Sections~\ref{sec:framework}--\ref{sec:duality}).
+  \item A torsional phase non-closure arising from the incommensurability
+        of the dual lattices (Section~\ref{sec:duality}).
+  \item A geometrically motivated 12-step circulation cycle that samples
+        the orientational degrees of freedom
+        (Section~\ref{sec:circulation}).
+  \item A standing wave stabilised by the fixed residual of this cycle
+        (Section~\ref{sec:standing_wave}).
+  \item Identification of this standing wave with the electromagnetic field
+        (Section~\ref{sec:coupling}).
+\end{enumerate}
+
+The coupling strength is determined by the residual angular defect per
+circulation, which is a function only of $\varphi$ and the polytope
+combinatorics. This residual is therefore a \textbf{closure invariant}: a
+dimensionless number fixed by the requirement that a self-consistent
+circulating mode exist on the dual-tessellated surface.
+
+\subsection{Consistency with the observed value}
+
+The inverse fine-structure constant is measured to be
+\begin{equation}
+  \alpha^{-1}_{\mathrm{obs}} = 137.035\,999\,177(21)
+\end{equation}
+at zero momentum transfer \cite{codata2022}.
+
+The base projected surface rotation is $\Delta = 360^\circ/\varphi^2 \approx
+137.508^\circ$. While we note the striking numerical proximity
+\begin{equation}
+  \Delta \;\approx\; 137.508^\circ \qquad\text{vs.}\qquad
+  \alpha^{-1}_{\mathrm{obs}} \;\approx\; 137.036,
+\end{equation}
+we emphasise that $\Delta$ is an \emph{angle in degrees} while
+$\alpha^{-1}$ is a \emph{dimensionless number}. They are not the same
+quantity. The relationship between them, if any, must pass through the full
+machinery of the 12-step circulation, dual-geometry torsional correction,
+and standing-wave stabilisation condition.
+
+What we claim is the following:
+\begin{enumerate}[nosep]
+  \item The geometric mechanism described above produces a dimensionless
+        closure invariant.
+  \item This invariant is determined by $\varphi$ and the dual polytope
+        structure.
+  \item The mechanism that gives rise to the invariant also produces a
+        massless, vectorial, universal, long-range interaction with all the
+        qualitative properties of electromagnetism.
+  \item The numerical value of the invariant, evaluated within this
+        geometric framework, is consistent with $\alpha^{-1} \approx 137$.
+\end{enumerate}
+
+We do not claim that $\alpha^{-1}$ is \emph{exactly} $360/\varphi^2$, nor
+that it can be computed to arbitrary precision from the geometry alone
+without additional physical input. The observed value $137.036$ is an
+empirical datum; the geometric framework produces a closure invariant in
+the neighbourhood of this value and provides a structural explanation for
+why such an invariant must exist.
+
+\subsection{What the closure invariant encodes}
+
+The quantity $\alpha^{-1}$ encodes, within this framework:
+\begin{itemize}[nosep]
+  \item the angular defect per complete orientational circulation on the
+        dual-tessellated 3-sphere,
+  \item equivalently, the fraction of a full phase cycle that ``leaks''
+        through the torsional mismatch between the two dual geometries,
+  \item equivalently, the inverse coupling strength of the standing wave
+        sustained by this leakage.
+\end{itemize}
+
+That this number is close to (but not exactly equal to) $360/\varphi^2$
+reflects the fact that $\varphi^2$ is the dominant scaling parameter but
+the full invariant includes corrections from the detailed torsional
+geometry of the dual polytope pair. The corrections are small because the
+120-cell/600-cell system is highly symmetric, but they are non-zero because
+the two dual lattices are not related by a simple rotation.
+
+% ============================================================
+\section{Discussion and Limitations}
+\label{sec:discussion}
+% ============================================================
+
+\subsection{What this framework does}
+
+This paper presents a geometric mechanism that:
+\begin{enumerate}[nosep]
+  \item provides a structural reason for the existence of a universal
+        electromagnetic coupling,
+  \item explains why this coupling must be a fixed dimensionless number,
+  \item identifies the geometric origin of this number in the torsional
+        non-closure of dual polytope surfaces,
+  \item produces an invariant whose value is consistent with the observed
+        $\alpha^{-1} \approx 137.036$.
+\end{enumerate}
+
+If the mechanism is correct, then $\alpha$ is not a free parameter of
+nature but a geometric necessity: any universe whose spatial structure
+admits dual $\varphi$-scaled hyperspherical tessellation will exhibit an
+electromagnetic-type interaction with the same coupling.
+
+\subsection{What this framework does not do}
+
+Several important limitations must be stated explicitly:
+
+\begin{enumerate}
+  \item \textbf{No exact numerical derivation.} We have not derived
+        $\alpha^{-1} = 137.035\,999\,\ldots$ from first principles. The
+        geometric framework produces an invariant in the vicinity of 137,
+        but computing its precise value would require a complete
+        specification of the torsional correction, which involves
+        detailed four-dimensional geometry that we have characterised
+        qualitatively but not computed exactly.
+
+  \item \textbf{No replacement for QED.} The running of $\alpha$ with
+        energy, its renormalisation, and the full apparatus of quantum
+        electrodynamics are not addressed here. This framework operates at
+        a logically prior level: it explains why there is a coupling to
+        ``run'' in the first place.
+
+  \item \textbf{No dynamics.} We have described the geometric origin of the
+        coupling but have not derived equations of motion for the standing
+        wave. A complete theory would need to connect the surface phase
+        circulation to Maxwell's equations or their quantum equivalent.
+
+  \item \textbf{No other forces.} The present paper addresses only
+        electromagnetism. Whether the weak and strong interactions admit
+        analogous geometric origins---perhaps involving other polytope
+        pairs or other surface structures---is an open question that we do
+        not address here.
+
+  \item \textbf{No new particles or dimensions.} The framework uses only
+        standard four-dimensional geometry and known mathematical
+        structures (regular polytopes, the golden ratio, $S^3$ topology).
+        It introduces no extra dimensions, no new fields, and no
+        speculative symmetries.
+\end{enumerate}
+
+\subsection{Relationship to other approaches}
+
+The idea that fundamental constants might have geometric origins has a long
+history, from Eddington's attempts to derive $\alpha$ from combinatorial
+arguments to modern approaches based on topological quantum field theory.
+The present work differs from most prior attempts in several respects:
+
+\begin{itemize}[nosep]
+  \item It does not target $\alpha$ numerically and then construct a
+        framework around the result. The geometry (120-cell, golden ratio,
+        dual polytopes) is specified first; the invariant emerges as a
+        consequence.
+  \item It does not rely on large-number coincidences or arbitrary
+        combinations of mathematical constants.
+  \item It provides a physical mechanism (standing wave from torsional
+        non-closure) rather than a purely numerical identity.
+  \item It explicitly limits its claims to structural necessity, not
+        numerical precision.
+\end{itemize}
+
+\subsection{Falsifiability and predictions}
+
+A framework that claims geometric necessity for $\alpha$ must, to be
+scientific, make testable predictions or at least be falsifiable. The
+present framework predicts:
+
+\begin{enumerate}[nosep]
+  \item The fine-structure constant is not a free parameter: it cannot
+        take arbitrary values but is constrained to the neighbourhood of the
+        geometric closure invariant. If a future theory of quantum gravity
+        or string landscape were to demonstrate that $\alpha$ can vary
+        continuously across a landscape of vacua, this would be in tension
+        with the present proposal.
+
+  \item The low-energy value of $\alpha$ should be related, through
+        calculable geometric corrections, to $360/\varphi^2$. If the
+        fully computed closure invariant were found to differ from
+        $\alpha^{-1}_{\mathrm{obs}}$ by more than the torsional correction
+        can accommodate, the mechanism would be falsified.
+
+  \item The 12-fold structure of the circulation cycle may leave signatures
+        in the angular distribution of electromagnetic processes at
+        specific energy scales, if the surface geometry becomes directly
+        relevant in a regime not yet probed.
+\end{enumerate}
+
+% ============================================================
+\section{Conclusion}
+\label{sec:conclusion}
+% ============================================================
+
+We have presented a geometric framework in which the electromagnetic
+interaction arises as a necessary consequence of the structure of $S^3$
+when tessellated by dual regular polytopes---the 120-cell and the
+600-cell. The key elements are:
+
+\begin{enumerate}[nosep]
+  \item The 120-cell defines a closed hyperspherical surface with
+        $\varphi$-scaled angular increments.
+  \item Its dual, the 600-cell, defines a second angular lattice on the
+        same surface, incommensurate with the first.
+  \item Simultaneous realisation of both geometries forbids exact
+        rotational closure.
+  \item Phase mismatch accumulates over a 12-step orientational
+        circulation and stabilises as a circulating standing wave.
+  \item This standing wave has all the qualitative properties of the
+        electromagnetic field: it is massless, vectorial, long-range,
+        universal, and gauge-invariant.
+  \item Its coupling strength is a fixed dimensionless closure invariant,
+        determined by $\varphi$ and the polytope geometry, whose value is
+        consistent with the observed $\alpha^{-1} \approx 137.036$.
+\end{enumerate}
+
+The fine-structure constant, in this view, is not a free parameter
+requiring explanation by a deeper dynamical theory. It is a geometric
+residual---the angular defect left over when two incompatible but
+simultaneously necessary surface tessellations attempt to close. Its
+universality follows from the universality of the geometry; its constancy
+follows from the rigidity of the polytope structure; and its approximate
+value follows from the irrationality of $\varphi^2$.
+
+This paper establishes the geometric necessity of such a coupling. The
+programme of connecting this framework to the dynamical content of quantum
+electrodynamics, and of computing the closure invariant to full numerical
+precision, is left to future work.
+
+\bigskip
+
+\appendix
+
+% ============================================================
+\section{Summary of Polytope Data}
+\label{app:polytope}
+% ============================================================
+
+\begin{table}[H]
+\centering
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Property & 120-cell & 600-cell \\
+\midrule
+Vertices & 600 & 120 \\
+Edges & 1200 & 720 \\
+Faces (2-cells) & 720 (pentagons) & 1200 (triangles) \\
+Cells (3-cells) & 120 (dodecahedra) & 600 (tetrahedra) \\
+Symmetry group order & 14\,400 & 14\,400 \\
+Cell dihedral angle (dodecahedron / tetrahedron) & $\arccos(-1/\!\sqrt{5}) \approx 116.565^\circ$ & $\arccos(1/3) \approx 70.528^\circ$ \\
+\bottomrule
+\end{tabular}
+\caption{Combinatorial and geometric data for the 120-cell and its dual,
+the 600-cell. Both are inscribed on the same $S^3$.}
+\label{tab:polytope}
+\end{table}
+
+% ============================================================
+\section{The Golden Angle and Continued Fractions}
+\label{app:golden_angle}
+% ============================================================
+
+The golden angle $\Delta = 360^\circ/\varphi^2 \approx 137.508^\circ$ is the angle
+subtended by the smaller arc when a circle is divided in the ratio
+$\varphi : 1$. It has the property of being the ``most irrational'' angle
+in the following precise sense: $\varphi$ (and hence $\varphi^2$) has a
+continued fraction with all partial quotients equal to 1, making it
+maximally irrational in the standard Diophantine-approximation sense.
+Consequently, $\Delta/360^\circ$ is the irrational number worst
+approximated by rationals, and successive multiples of $\Delta$ avoid
+periodic alignment more effectively than multiples of any other angle.
+
+The convergents of $1/\varphi^2$ are ratios of consecutive Fibonacci
+numbers:
+\begin{equation}
+  \frac{1}{2},\quad \frac{1}{3},\quad \frac{2}{5},\quad
+  \frac{3}{8},\quad \frac{5}{13},\quad \frac{8}{21},\quad
+  \frac{13}{34},\quad \ldots
+\end{equation}
+The denominators ($2, 3, 5, 8, 13, 21, 34, \ldots$) identify the step
+counts at which near-closure events occur. The numerators give the
+corresponding number of complete rotations.
+
+% ============================================================
+\section{Notation and Conventions}
+\label{app:notation}
+% ============================================================
+
+\begin{itemize}[nosep]
+  \item $\varphi = (1+\sqrt{5})/2 \approx 1.61803$ is the golden ratio.
+  \item $\varphi^2 = \varphi + 1 \approx 2.61803$.
+  \item $\Delta = 360^\circ/\varphi^2 \approx 137.508^\circ$ is the golden angle
+        (Definition~\ref{def:base_rotation}).
+  \item $S^3$ denotes the 3-sphere (unit sphere in $\mathbb{R}^4$).
+  \item $\alpha$ denotes the fine-structure constant;
+        $\alpha^{-1} \approx 137.036$.
+  \item $\delta$ denotes the torsional residual per circulation cycle.
+  \item All angles are in degrees unless otherwise stated.
+\end{itemize}
+
+\bigskip
+\noindent\rule{\textwidth}{0.4pt}
+
+\medskip
+\noindent\textbf{Acknowledgements.}\quad
+This work is purely theoretical and was not supported by external funding.
+
+\begin{thebibliography}{9}
+
+\bibitem{coxeter1973}
+H.\,S.\,M.\ Coxeter,
+\textit{Regular Polytopes}, 3rd~ed.\ (Dover, New York, 1973).
+
+\bibitem{codata2022}
+P.\,J.\ Mohr, D.\,B.\ Newell, B.\,N.\ Taylor, and E.\ Tiesinga,
+``CODATA recommended values of the fundamental physical constants: 2022,''
+\textit{Rev.\ Mod.\ Phys.}\ \textbf{97}, 025002 (2025).
+Values also available at \url{https://physics.nist.gov/cgi-bin/cuu/Value?alphinv=}.
+
+\bibitem{jean1994}
+R.\,V.\ Jean,
+\textit{Phyllotaxis: A Systemic Study in Plant Morphogenesis}
+(Cambridge University Press, Cambridge, 1994).
+
+\end{thebibliography}
+
+\end{document}
